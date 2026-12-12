@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start here</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <h1>Start here</h1>
+  <span id="conn" class="conn" role="status" aria-live="polite">connecting</span>
+</header>
+
+<main>
+  <section id="view-start" class="view">
+    <div id="start-sources" class="small-note" role="status"></div>
+    <div id="start-stale" class="banner warn" hidden></div>
+    <div id="start-cols" class="start-cols">
+      <aside class="start-side">
+        <div class="side-head">Project <span>need you / to do</span></div>
+        <nav id="start-nav" aria-label="Projects"></nav>
+        <select id="start-select" aria-label="Project"></select>
+        <div class="side-search">
+          <input type="search" id="start-search" aria-label="Search everything on Start here" placeholder="Search everything" autocomplete="off">
+        </div>
+      </aside>
+      <div class="start-main">
+        <div id="start-results" hidden></div>
+        <div id="start-project" hidden></div>
+        <div id="start-all">
+          <div id="start-top-wrap" hidden>
+            <h2>Top 3 right now</h2>
+            <ol id="start-top" class="top3"></ol>
+          </div>
+          <h2>By project</h2>
+          <div id="start-state-note" class="empty"></div>
+          <div id="start-projects-note" class="small-note"></div>
+          <div id="start-issues-note" class="small-note"></div>
+          <div class="table-wrap">
+            <table id="start-table" class="proj-table">
+              <thead><tr><th>Project</th><th>Needs you</th><th>To do</th><th>Running</th><th>Loose ends</th><th>Waiting to close</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div id="start-loose-note" class="small-note"></div>
+          <h2>Running now</h2>
+          <div id="start-runs-note" class="small-note"></div>
+          <ul id="start-running" class="plain"></ul>
+          <div id="start-infra" class="small-note"></div>
+          <h2>Decided</h2>
+          <div id="decided-count" class="small-note"></div>
+          <ul id="start-decided" class="plain"></ul>
+          <h2>Newest log lines</h2>
+          <div id="start-log-note" class="small-note"></div>
+          <ul id="start-log" class="plain"></ul>
+          <h2>Where things are</h2>
+          <div id="start-where"></div>
+          <h2>Links</h2>
+          <ul id="start-links" class="plain"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

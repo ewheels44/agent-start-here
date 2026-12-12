@@ -1,0 +1,11 @@
+{
+  "projects": [
+    {"id": "api", "label": "api", "repos": ["recipe-api"]},
+    {"id": "web", "label": "web", "repos": ["recipe-web"]},
+    {"id": "mobile", "label": "mobile", "repos": ["recipe-mobile"]},
+    {"id": "infra", "label": "infra", "repos": ["recipe-infra"]},
+    {"id": "docs", "label": "docs", "repos": ["recipe-docs"]},
+    {"id": "design", "label": "design"},
+    {"id": "other", "label": "Not a repo"}
+  ]
+}

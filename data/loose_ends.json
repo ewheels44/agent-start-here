@@ -1,0 +1,20 @@
+{
+  "checkpoints": [
+    {"time": "2026-12-11T18:00:00Z", "repo": "recipe-web", "note": "sorted 4 items, 2 left open"},
+    {"time": "2026-12-12T07:45:00Z", "repo": "recipe-api", "note": "sorted 3 items, 5 left open"}
+  ],
+  "loose_ends": [
+    {"id": "LE-1", "time": "2026-12-12T07:40:00Z", "repo": "recipe-api", "source": "session_end", "suggest": "issue", "resolved": null,
+     "text": "The quota check returns 500 instead of 429 when the key is missing. Mentioned once, never filed."},
+    {"id": "LE-2", "time": "2026-12-11T21:15:00Z", "repo": "recipe-web", "source": "idle", "suggest": "decided", "resolved": null,
+     "text": "Agreed to drop the carousel on the home page, but the decision was never written down."},
+    {"id": "LE-3", "time": "2026-12-11T16:05:00Z", "repo": "recipe-mobile", "source": "pre_compact", "suggest": "issue", "resolved": null,
+     "text": "The timer keeps running after the screen locks. Needs a test on a real phone."},
+    {"id": "LE-4", "time": "2026-12-10T12:30:00Z", "repo": "recipe-infra", "source": "session_end", "suggest": "needs_you", "resolved": null,
+     "projects": ["infra", "api"], "text": "Nobody owns the certificate renewal for the public API. Ask who should."},
+    {"id": "LE-5", "time": "2026-12-09T10:00:00Z", "repo": "notes", "source": "idle", "suggest": "drop", "resolved": null,
+     "text": "A passing idea about recipe videos. Probably nothing."},
+    {"id": "LE-6", "time": "2026-12-08T09:00:00Z", "repo": "recipe-docs", "source": "session_end", "suggest": "issue",
+     "resolved": "2026-12-09T09:00:00Z", "text": "Add a screenshot to the install page. Already filed."}
+  ]
+}
